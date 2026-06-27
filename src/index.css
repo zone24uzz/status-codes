@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --color-surface-50: #f8f9fc;
+  --color-surface-100: #f0f2f7;
+  --color-surface-200: #e2e5ee;
+  --color-surface-300: #c8cddb;
+  --color-surface-400: #a8aec0;
+  --color-surface-500: #8a90a4;
+  --color-surface-600: #6e7488;
+  --color-surface-700: #5a5f72;
+  --color-surface-800: #3b3f50;
+  --color-surface-900: #282c3a;
+  --color-surface-950: #1a1d27;
+
+  --color-dark-50: #e8eaed;
+  --color-dark-100: #c4c8cf;
+  --color-dark-200: #9ea3af;
+  --color-dark-300: #787e8f;
+  --color-dark-400: #5c6375;
+  --color-dark-500: #40485b;
+  --color-dark-600: #343b4d;
+  --color-dark-700: #282e3d;
+  --color-dark-800: #1e222e;
+  --color-dark-850: #181b25;
+  --color-dark-900: #13151d;
+  --color-dark-950: #0c0e14;
+
+  --color-info: #3b82f6;
+  --color-info-bg: rgba(59, 130, 246, 0.15);
+  --color-success: #22c55e;
+  --color-success-bg: rgba(34, 197, 94, 0.15);
+  --color-warning: #f59e0b;
+  --color-warning-bg: rgba(245, 158, 11, 0.15);
+  --color-danger: #ef4444;
+  --color-danger-bg: rgba(239, 68, 68, 0.15);
+  --color-purple: #a855f7;
+  --color-purple-bg: rgba(168, 85, 247, 0.15);
+
+  --color-accent: #6366f1;
+  --color-accent-hover: #818cf8;
+  --color-accent-bg: rgba(99, 102, 241, 0.12);
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-slow: float 8s ease-in-out infinite;
+  --animate-float-slower: float 10s ease-in-out infinite;
+  --animate-pulse-soft: pulse-soft 2s ease-in-out infinite;
+  --animate-shimmer: shimmer 2s linear infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-20px) rotate(2deg); }
+  66% { transform: translateY(10px) rotate(-1deg); }
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-dark-600) transparent;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: linear-gradient(135deg, #0c0e14 0%, #13151d 30%, #1a1d27 60%, #0c0e14 100%);
+  color: #e2e5ee;
+  min-height: 100vh;
+}
+
+::selection {
+  background-color: var(--color-accent-bg);
+  color: var(--color-accent-hover);
+}
